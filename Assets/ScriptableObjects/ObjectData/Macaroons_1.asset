@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c810dc59f0b8a49b195eddeaecc3f9, type: 3}
+  m_Name: Macaroons_1
+  m_EditorClassIdentifier: 
+  objectKey: 121
+  objectName: Macaroons_1
+  objectSprite: {fileID: 21300000, guid: 2666715aeb537bd42bd7a77c6375fc46, type: 3}
+  objectScale: 4
+  objectPrefab: {fileID: 306062839608726221, guid: cc6bacfca96451c4c9889746b2f521dd, type: 3}

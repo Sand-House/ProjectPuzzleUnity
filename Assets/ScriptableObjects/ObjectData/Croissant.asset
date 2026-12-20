@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c810dc59f0b8a49b195eddeaecc3f9, type: 3}
+  m_Name: Croissant
+  m_EditorClassIdentifier: 
+  objectKey: 108
+  objectName: Croissant
+  objectSprite: {fileID: 21300000, guid: 0e5df8de75394d34fb60287bdbae72f2, type: 3}
+  objectScale: 4
+  objectPrefab: {fileID: 5811645961818125719, guid: 34b1126194db6fa4eb577b1063918c0c, type: 3}

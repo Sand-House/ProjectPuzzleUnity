@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c810dc59f0b8a49b195eddeaecc3f9, type: 3}
+  m_Name: Lollipop_1
+  m_EditorClassIdentifier: 
+  objectKey: 118
+  objectName: Lollipop_1
+  objectSprite: {fileID: 21300000, guid: 3a6966ab61227624183c134756e2c38a, type: 3}
+  objectScale: 4
+  objectPrefab: {fileID: 4781399078578695104, guid: 38fdf037f82e09745868900d8f60fc61, type: 3}

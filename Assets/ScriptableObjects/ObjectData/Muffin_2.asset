@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3c810dc59f0b8a49b195eddeaecc3f9, type: 3}
+  m_Name: Muffin_2
+  m_EditorClassIdentifier: 
+  objectKey: 125
+  objectName: Muffin_2
+  objectSprite: {fileID: 21300000, guid: 5f9273c3caf9fe04ab3a02a39da4c7c3, type: 3}
+  objectScale: 4
+  objectPrefab: {fileID: 1108410313111881555, guid: dbe78fac086d32d4b98cd11c9ef64768, type: 3}
